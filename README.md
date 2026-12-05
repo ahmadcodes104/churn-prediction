@@ -65,16 +65,7 @@ A **Random Forest** classifier is served through a **Flask** REST API, and a sep
 
 ---
 
-## 📊 Results
 
-| Metric | Score |
-|---|---|
-| Accuracy | _add value_ |
-| Precision (Churn) | _add value_ |
-| Recall (Churn) | _add value_ |
-| F1-score (Churn) | _add value_ |
-
----
 
 ## 🚀 How to Run
 
@@ -129,8 +120,6 @@ python console.py
   "churn_probability": "78.0%",
   "safe_probability": "22.0%"
 }
-```
-*(Example values only.)*
 
 ---
 
