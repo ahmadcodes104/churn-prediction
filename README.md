@@ -123,6 +123,8 @@ python console.py
 
 ---
 
+
+---
 ## 🔮 Future Improvements
 
 - Compare Random Forest with Logistic Regression and XGBoost
