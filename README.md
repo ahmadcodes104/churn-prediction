@@ -65,7 +65,16 @@ A **Random Forest** classifier is served through a **Flask** REST API, and a sep
 
 ---
 
+## 📊 Model Evaluation
 
+The model is evaluated on a held-out 20% test set using:
+- **Accuracy**
+- **Precision, recall and F1-score** for both classes (classification report)
+- **Confusion matrix**, showing correct and incorrect predictions for customers who stay and customers who leave
+
+All metrics are printed when you run the training script.
+
+---
 
 ## 🚀 How to Run
 
@@ -120,11 +129,11 @@ python console.py
   "churn_probability": "78.0%",
   "safe_probability": "22.0%"
 }
+```
+*(Example values only.)*
 
 ---
 
-
----
 ## 🔮 Future Improvements
 
 - Compare Random Forest with Logistic Regression and XGBoost
