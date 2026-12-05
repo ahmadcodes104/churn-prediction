@@ -1,0 +1,16 @@
+# Trained model files - recreate them by running: python MLProjChurn.py
+model/
+*.pkl
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
